@@ -1,6 +1,6 @@
 # Huanbo Xu
 
-I’m a final-year undergraduate in Electronic and Information Engineering at UESTC and the University of Glasgow. At UESTC’s Robotics Research Center, I work with Zhinan Peng on adaptive control for lower-limb exoskeletons. I test controllers in MuJoCo and build [AI4Snow](https://gem-dot.github.io/snow.html), a video coaching agent for snowboarders.
+I’m a final-year undergraduate in Electronic and Information Engineering at UESTC and the University of Glasgow. At UESTC’s Robotics Research Center, I study adaptive control for lower-limb exoskeletons under the guidance of Professor Zhinan Peng. I test controllers in MuJoCo and build [AI4Snow](https://gem-dot.github.io/snow.html), a video coaching agent for snowboarders.
 
 My research interests are **learning-based robot control**, **simulation and evaluation infrastructure for embodied AI**, and **domain-specific AI agents**.
 
