@@ -1,6 +1,8 @@
-# Huanbo Xu
+# Bill Xu
 
-I study how wearable robots can use movement intent to decide when to assist. I’m a final-year Electronic and Information Engineering student at UESTC and the University of Glasgow.
+I’m a final-year undergraduate in Electronic and Information Engineering at UESTC and the University of Glasgow. At UESTC’s Robotics Research Center, I work with Zhinan Peng on adaptive control for lower-limb exoskeletons. I test controllers in MuJoCo and build [AI4Snow](https://gem-dot.github.io/snow.html), a video coaching agent for snowboarders.
+
+My research interests are **learning-based robot control**, **simulation and evaluation infrastructure for embodied AI**, and **domain-specific AI agents**.
 
 [Academic homepage](https://gem-dot.github.io/) · [CV](https://gem-dot.github.io/Huanbo-Xu-CV.pdf) · [Email](mailto:huanboxu2026@163.com)
 
@@ -8,7 +10,7 @@ I study how wearable robots can use movement intent to decide when to assist. I�
 
 ## Academic research
 
-My first-author work explores three decisions in exoskeleton control. How should a robot combine delayed signals, update its policy and adapt to a person’s movement?
+I publish as **Huanbo Xu**. My first-author papers explore how exoskeletons can combine delayed signals, update a control policy and adapt to human movement.
 
 <table>
 <tr>
