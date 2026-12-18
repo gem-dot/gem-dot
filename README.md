@@ -1,4 +1,4 @@
-# Bill Xu
+# Huanbo Xu
 
 I’m a final-year undergraduate in Electronic and Information Engineering at UESTC and the University of Glasgow. At UESTC’s Robotics Research Center, I work with Zhinan Peng on adaptive control for lower-limb exoskeletons. I test controllers in MuJoCo and build [AI4Snow](https://gem-dot.github.io/snow.html), a video coaching agent for snowboarders.
 
@@ -10,7 +10,7 @@ My research interests are **learning-based robot control**, **simulation and eva
 
 ## Academic research
 
-I publish as **Huanbo Xu**. My first-author papers explore how exoskeletons can combine delayed signals, update a control policy and adapt to human movement.
+My first-author papers explore how exoskeletons can combine delayed signals, update a control policy and adapt to human movement.
 
 <table>
 <tr>
